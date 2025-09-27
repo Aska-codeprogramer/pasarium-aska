@@ -1,0 +1,422 @@
+@font-face {
+  font-family: kaushan;
+  src: url(font/kaushanscript-regular-webfont.woff) format(woff);
+}
+@font-face {
+  font-family: firans;
+  src: url(font/firasans-book-webfont.woff) format(woff);
+}
+@font-face {
+  font-family: mont;
+  src: url(font/Mont-HeavyDEMO.woff) format(woff);
+}
+@font-face {
+  font-family: roman;
+  src: url(font/RomanSerif.woff) format(woff);
+}
+.container-fluid1 {
+  width: 100%;
+  height: 50px;
+  background-color: #aeaeae;
+  box-sizing: border-box;
+  float: left;
+}
+.list-navbar {
+  display: flex;
+  margin-top: 10px;
+  justify-content: right;
+  margin-right: 5px;
+}
+.item-navbar {
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.a1 {
+  text-decoration: none;
+}
+.nama-navbar {
+  font-size: 1.2rem;
+  font-family: mont;
+  float: left;
+  margin-left: 10px;
+  margin-top: 2px;
+}
+.p1 {
+  color: black;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  font-family: mont;
+  margin-top: 200px;
+  margin-left: 50px;
+}
+.p3 {
+  color: black;
+  font-size: 1.1rem;
+  margin-left: 50px;
+  margin-top: -15px;
+  font-family: roman;
+  text-transform: capitalize;
+  width: 40%;
+}
+.button-1 {
+  margin-left: 50px;
+  width: 200px;
+  height: 30px;
+  background-color: blue;
+  display: flex;
+  border-radius: 5px;
+  margin-top: -10px;
+  margin-right: 10px;
+  float: left;
+}
+.a2 {
+  text-decoration: none;
+  text-transform: uppercase;
+  margin-left: 32px;
+  color: white;
+  margin-top: 2px;
+}
+.a2:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.button-a3 {
+  margin-top: -8px;
+  float: left;
+}
+.a3 {
+  text-transform: uppercase;
+  font-weight: bold;
+  text-underline-offset: 2px;
+}
+.gambar-pertama {
+  display: flex;
+  float: left;
+  margin-left: 230px;
+  margin-top: -220px;
+}
+.img-pertama {
+  width: 500px;
+  height: 350px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px black;
+}
+
+.layanan {
+  display: flex;
+  justify-content: center;
+}
+.text-layanan {
+  color: black;
+  font-weight: bold;
+  font-family: monospace;
+  font-size: 1.5rem;
+  margin-top: 190px;
+  text-transform: uppercase;
+}
+.item-layanan1 {
+  box-sizing: border-box;
+  width: 380px;
+  height: 250px;
+  background-color: black;
+  margin-bottom: 80px;
+  margin-top: 40px;
+  margin-left: 30px;
+  float: left;
+  display: flex;
+  justify-content: left;
+  border-radius: 20px;
+  box-shadow: 4px 4px 4px 4px black;
+}
+.item-layanan2 {
+  box-sizing: border-box;
+  width: 380px;
+  height: 250px;
+  background-color: black;
+  margin-bottom: 80px;
+  margin-top: 40px;
+  margin-left: 20px;
+  float: left;
+  justify-content: center;
+  display: flex;
+  border-radius: 20px;
+  box-shadow: 4px 4px 4px 4px black;
+}
+.item-layanan3 {
+  box-sizing: border-box;
+  width: 380px;
+  height: 250px;
+  background-color: black;
+  margin-bottom: 80px;
+  margin-top: 40px;
+  margin-left: 20px;
+  float: left;
+  display: flex;
+  justify-content: right;
+  float: left;
+  border-radius: 20px;
+  box-shadow: 4px 4px 4px 4px black;
+}
+.semua-layanan {
+  width: 380px;
+  height: 250px;
+}
+
+.gambar-profil {
+  display: flex;
+  justify-content: left;
+  margin-top: 50px;
+  margin-bottom: 80px;
+  margin-left: 30px;
+  margin-right: 15px;
+  float: left;
+}
+.img-profil {
+  width: 500px;
+  height: 350px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px black;
+}
+.nama-profil {
+  font-family: roman;
+  text-transform: uppercase;
+  padding-top: 70px;
+  color: white;
+  letter-spacing: 3px;
+}
+.sub-judul-profil {
+  display: flex;
+  margin-top: -10px;
+}
+.isi-sub-judul-profil {
+  color: black;
+  font-family: mont;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+}
+.text-isi-judul-profil {
+  text-transform: capitalize;
+  font-family: roman;
+  font-size: 1.2rem;
+  width: 85%;
+  text-align: justify;
+}
+.isi-ancor-portofolio {
+  color: blue;
+  text-transform: capitalize;
+  font-family: roman;
+  text-underline-offset: 2px;
+}
+.kotak {
+  width: 100%;
+  background-color: #a7a7a7;
+}
+.isi-portofolio {
+  display: flex;
+  justify-content: center;
+}
+.atur-card1 {
+  margin-right: 20px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  float: left;
+}
+.isi-footer {
+  width: 100%;
+  background-color: rgb(25, 24, 24);
+  display: flex;
+  justify-content: center;
+}
+.text-footer {
+  font-family: roman;
+  color: white;
+  font-size: 1rem;
+  text-transform: capitalize;
+  padding-top: 7px;
+}
+
+@media (max-width: 768px) {
+  .nama-navbar {
+    margin-left: 0px;
+  }
+  .list-navbar {
+    margin-right: 2px;
+  }
+  .item-navbar {
+    font-size: 0.8rem;
+  }
+  .p1 {
+    margin-top: 30px;
+    margin-left: 0px;
+    text-align: center;
+    font-size: 1rem;
+  }
+  .p2 {
+    margin-top: -18px;
+    margin-left: 0px;
+    text-align: center;
+  }
+  .p3 {
+    text-align: center;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: -12px;
+    width: 100%;
+    font-size: 0.7rem;
+  }
+  .button-1 {
+    margin-left: 75px;
+    width: 130px;
+    height: 30px;
+    background-color: blue;
+    display: flex;
+    border-radius: 5px;
+    margin-top: -6px;
+    float: left;
+    margin-right: 10px;
+  }
+  .a2 {
+    margin-left: 10px;
+    margin-top: 4px;
+    font-size: 0.8rem;
+  }
+  .button-a3 {
+    margin-top: -4px;
+  }
+  .a3 {
+    font-size: 0.9rem;
+  }
+  .gambar-pertama {
+    display: flex;
+    justify-content: center;
+    float: none;
+    clear: left;
+    margin-left: 0px;
+    margin-top: 60px;
+  }
+  .img-pertama {
+    width: 350px;
+    height: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+  }
+
+  .layanan {
+    margin-top: -130px;
+    margin-bottom: 10px;
+  }
+  .semua-layanan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .item-layanan1 {
+    clear: left;
+    box-sizing: border-box;
+    width: 300px;
+    height: 200px;
+    margin-bottom: 23px;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .item-layanan2 {
+    clear: left;
+    width: 300px;
+    height: 200px;
+    margin-bottom: 23px;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    justify-content: center;
+    display: flex;
+  }
+  .item-layanan3 {
+    clear: left;
+    width: 300px;
+    height: 200px;
+    margin-bottom: 23px;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    justify-content: center;
+    display: flex;
+  }
+  .container-fluid3 {
+    display: flex;
+    justify-content: center;
+  }
+
+  .gambar-profil {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+    margin-bottom: 5px;
+    margin-left: 0px;
+    margin-right: 0px;
+    float: none;
+  }
+  .img-profil {
+    width: 320px;
+    height: 250px;
+  }
+  .profil {
+    display: flex;
+    justify-content: center;
+  }
+  .nama-profil {
+    font-family: roman;
+    text-transform: uppercase;
+    padding-top: 10px;
+    color: white;
+  }
+  .sub-judul-profil {
+    display: flex;
+    justify-content: center;
+  }
+  .isi-sub-judul-profil {
+    text-align: center;
+  }
+  .isi-judul-profil {
+    display: flex;
+    justify-content: center;
+  }
+  .text-isi-judul-profil {
+    text-transform: capitalize;
+    font-family: roman;
+    font-size: 0.6rem;
+    width: 85%;
+    text-align: center;
+  }
+  .ancor-portofolio {
+    display: flex;
+    justify-content: center;
+    margin-top: -12px;
+    margin-bottom: 50px;
+  }
+  .isi-ancor-portofolio {
+    font-size: 0.8rem;
+  }
+  .isi-portofolio {
+    display: flex;
+    justify-content: center;
+  }
+  .atur-card1 {
+    margin-right: 5px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 0px;
+    float: left;
+  }
+  .card-text {
+    font-size: 0.8rem;
+  }
+  .text-footer {
+    font-family: roman;
+    color: white;
+    font-size: 0.7rem;
+    text-transform: capitalize;
+    padding-top: 13px;
+  }
+}
